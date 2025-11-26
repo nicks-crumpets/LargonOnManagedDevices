@@ -1,0 +1,72 @@
+[Wed Nov 05 14:00:24.289481 2025] [mpm_winnt:notice] [pid 13488:tid 452] AH00455: Apache/2.4.62 (Win64) OpenSSL/3.0.15 PHP/8.3.26 configured -- resuming normal operations
+[Wed Nov 05 14:00:24.289481 2025] [mpm_winnt:notice] [pid 13488:tid 452] AH00456: Apache Lounge VS17 Server built: Sep  4 2024 10:31:52
+[Wed Nov 05 14:00:24.289481 2025] [core:notice] [pid 13488:tid 452] AH00094: Command line: 'C:\\Users\\nb378366\\Documents\\laragon\\bin\\apache\\httpd-2.4.62-240904-win64-VS17\\bin\\httpd -d C:/Users/nb378366/Documents/laragon/bin/apache/httpd-2.4.62-240904-win64-VS17'
+[Wed Nov 05 14:00:24.294509 2025] [mpm_winnt:notice] [pid 13488:tid 452] AH00418: Parent: Created child process 392
+Apache server interrupted...
+025] [mpm_winnt:notice] [pid 392:tid 460] AH00354: Child: Starting 64 worker threads.
+[Wed Nov 05 14:11:05.775902 2025] [authz_core:error] [pid 392:tid 1212] [client ::1:63115] AH01630: client denied by server configuration: C:/Users/nb378366/Documents/laragon/etc/apps/phpmyadmin/
+[Wed Nov 05 14:11:19.930895 2025] [authz_core:error] [pid 392:tid 1212] [client ::1:61974] AH01630: client denied by server configuration: C:/Users/nb378366/Documents/laragon/etc/apps/phpmyadmin/
+[Wed Nov 05 14:12:10.908097 2025] [mpm_winnt:notice] [pid 13488:tid 452] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+Apache server interrupted...
+Apache server interrupted...
+[Wed Nov 05 14:12:12.932322 2025] [mpm_winnt:notice] [pid 392:tid 460] AH00364: Child: All worker threads have exited.
+[Wed Nov 05 14:12:12.953368 2025] [mpm_winnt:notice] [pid 13488:tid 452] AH00430: Parent: Child process 392 exited successfully.
+[Wed Nov 05 14:12:26.480718 2025] [mpm_winnt:notice] [pid 18372:tid 484] AH00455: Apache/2.4.62 (Win64) OpenSSL/3.0.15 PHP/8.3.26 configured -- resuming normal operations
+[Wed Nov 05 14:12:26.480718 2025] [mpm_winnt:notice] [pid 18372:tid 484] AH00456: Apache Lounge VS17 Server built: Sep  4 2024 10:31:52
+[Wed Nov 05 14:12:26.480718 2025] [core:notice] [pid 18372:tid 484] AH00094: Command line: 'C:\\Users\\nb378366\\Documents\\laragon\\bin\\apache\\httpd-2.4.62-240904-win64-VS17\\bin\\httpd -d C:/Users/nb378366/Documents/laragon/bin/apache/httpd-2.4.62-240904-win64-VS17'
+[Wed Nov 05 14:12:26.488746 2025] [mpm_winnt:notice] [pid 18372:tid 484] AH00418: Parent: Created child process 17176
+Apache server interrupted...
+025] [mpm_winnt:notice] [pid 17176:tid 516] AH00354: Child: Starting 64 worker threads.
+[Wed Nov 05 15:16:45.690441 2025] [mpm_winnt:notice] [pid 18372:tid 484] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+Apache server interrupted...
+[Wed Nov 05 15:16:47.717620 2025] [mpm_winnt:notice] [pid 17176:tid 516] AH00364: Child: All worker threads have exited.
+[Wed Nov 05 15:16:47.749172 2025] [mpm_winnt:notice] [pid 18372:tid 484] AH00430: Parent: Child process 17176 exited successfully.
+[Wed Nov 05 15:16:52.860012 2025] [mpm_winnt:notice] [pid 14604:tid 472] AH00455: Apache/2.4.62 (Win64) OpenSSL/3.0.15 PHP/8.3.26 configured -- resuming normal operations
+[Wed Nov 05 15:16:52.860012 2025] [mpm_winnt:notice] [pid 14604:tid 472] AH00456: Apache Lounge VS17 Server built: Sep  4 2024 10:31:52
+[Wed Nov 05 15:16:52.860012 2025] [core:notice] [pid 14604:tid 472] AH00094: Command line: 'C:\\Users\\nb378366\\Documents\\laragon\\bin\\apache\\httpd-2.4.62-240904-win64-VS17\\bin\\httpd -d C:/Users/nb378366/Documents/laragon/bin/apache/httpd-2.4.62-240904-win64-VS17'
+[Wed Nov 05 15:16:52.867871 2025] [mpm_winnt:notice] [pid 14604:tid 472] AH00418: Parent: Created child process 21000
+Apache server interrupted...
+025] [mpm_winnt:notice] [pid 21000:tid 472] AH00354: Child: Starting 64 worker threads.
+[Wed Nov 05 15:20:23.773202 2025] [mpm_winnt:notice] [pid 14604:tid 472] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+Apache server interrupted...
+Apache server interrupted...
+[Wed Nov 05 15:20:25.797703 2025] [mpm_winnt:notice] [pid 21000:tid 472] AH00364: Child: All worker threads have exited.
+[Wed Nov 05 15:20:25.829029 2025] [mpm_winnt:notice] [pid 14604:tid 472] AH00430: Parent: Child process 21000 exited successfully.
+[Wed Nov 05 15:20:35.492477 2025] [mpm_winnt:notice] [pid 21284:tid 480] AH00455: Apache/2.4.62 (Win64) OpenSSL/3.0.15 PHP/8.3.26 configured -- resuming normal operations
+[Wed Nov 05 15:20:35.492477 2025] [mpm_winnt:notice] [pid 21284:tid 480] AH00456: Apache Lounge VS17 Server built: Sep  4 2024 10:31:52
+[Wed Nov 05 15:20:35.492477 2025] [core:notice] [pid 21284:tid 480] AH00094: Command line: 'C:\\Users\\nb378366\\Documents\\laragon\\bin\\apache\\httpd-2.4.62-240904-win64-VS17\\bin\\httpd -d C:/Users/nb378366/Documents/laragon/bin/apache/httpd-2.4.62-240904-win64-VS17'
+[Wed Nov 05 15:20:35.508742 2025] [mpm_winnt:notice] [pid 21284:tid 480] AH00418: Parent: Created child process 16832
+Apache server interrupted...
+025] [mpm_winnt:notice] [pid 16832:tid 496] AH00354: Child: Starting 64 worker threads.
+[Wed Nov 05 15:21:04.125554 2025] [mpm_winnt:notice] [pid 21284:tid 480] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+Apache server interrupted...
+Apache server interrupted...
+Apache server interrupted...
+[Wed Nov 05 15:21:07.244170 2025] [mpm_winnt:notice] [pid 16832:tid 496] AH00364: Child: All worker threads have exited.
+[Wed Nov 05 15:21:07.270054 2025] [mpm_winnt:notice] [pid 21284:tid 480] AH00430: Parent: Child process 16832 exited successfully.
+[Wed Nov 05 15:21:12.373644 2025] [mpm_winnt:notice] [pid 21944:tid 472] AH00455: Apache/2.4.62 (Win64) OpenSSL/3.0.15 PHP/8.3.26 configured -- resuming normal operations
+[Wed Nov 05 15:21:12.373644 2025] [mpm_winnt:notice] [pid 21944:tid 472] AH00456: Apache Lounge VS17 Server built: Sep  4 2024 10:31:52
+[Wed Nov 05 15:21:12.373644 2025] [core:notice] [pid 21944:tid 472] AH00094: Command line: 'C:\\Users\\nb378366\\Documents\\laragon\\bin\\apache\\httpd-2.4.62-240904-win64-VS17\\bin\\httpd -d C:/Users/nb378366/Documents/laragon/bin/apache/httpd-2.4.62-240904-win64-VS17'
+[Wed Nov 05 15:21:12.373644 2025] [mpm_winnt:notice] [pid 21944:tid 472] AH00418: Parent: Created child process 8756
+Apache server interrupted...
+025] [mpm_winnt:notice] [pid 8756:tid 496] AH00354: Child: Starting 64 worker threads.
+[Wed Nov 05 15:35:09.767719 2025] [mpm_winnt:notice] [pid 21944:tid 472] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+Apache server interrupted...
+[Wed Nov 05 15:35:11.782252 2025] [mpm_winnt:notice] [pid 8756:tid 496] AH00364: Child: All worker threads have exited.
+[Wed Nov 05 15:35:11.802299 2025] [mpm_winnt:notice] [pid 21944:tid 472] AH00430: Parent: Child process 8756 exited successfully.
+[Wed Nov 05 15:36:02.072550 2025] [mpm_winnt:notice] [pid 2348:tid 484] AH00455: Apache/2.4.62 (Win64) OpenSSL/3.0.15 PHP/8.3.26 configured -- resuming normal operations
+[Wed Nov 05 15:36:02.072550 2025] [mpm_winnt:notice] [pid 2348:tid 484] AH00456: Apache Lounge VS17 Server built: Sep  4 2024 10:31:52
+[Wed Nov 05 15:36:02.072550 2025] [core:notice] [pid 2348:tid 484] AH00094: Command line: 'C:\\Users\\nb378366\\Documents\\laragon\\bin\\apache\\httpd-2.4.62-240904-win64-VS17\\bin\\httpd -d C:/Users/nb378366/Documents/laragon/bin/apache/httpd-2.4.62-240904-win64-VS17'
+[Wed Nov 05 15:36:02.072550 2025] [mpm_winnt:notice] [pid 2348:tid 484] AH00418: Parent: Created child process 11756
+Apache server interrupted...
+025] [mpm_winnt:notice] [pid 11756:tid 252] AH00354: Child: Starting 64 worker threads.
+[Wed Nov 05 15:43:01.731267 2025] [mpm_winnt:notice] [pid 2348:tid 484] AH00422: Parent: Received shutdown signal -- Shutting down the server.
+Apache server interrupted...
+Apache server interrupted...
+[Wed Nov 05 15:43:03.759719 2025] [mpm_winnt:notice] [pid 11756:tid 252] AH00364: Child: All worker threads have exited.
+[Wed Nov 05 15:43:03.775755 2025] [mpm_winnt:notice] [pid 2348:tid 484] AH00430: Parent: Child process 11756 exited successfully.
+[Wed Nov 05 15:45:10.692912 2025] [mpm_winnt:notice] [pid 18064:tid 532] AH00455: Apache/2.4.62 (Win64) OpenSSL/3.0.15 PHP/8.3.26 configured -- resuming normal operations
+[Wed Nov 05 15:45:10.692912 2025] [mpm_winnt:notice] [pid 18064:tid 532] AH00456: Apache Lounge VS17 Server built: Sep  4 2024 10:31:52
+[Wed Nov 05 15:45:10.692912 2025] [core:notice] [pid 18064:tid 532] AH00094: Command line: 'C:\\Users\\nb378366\\Documents\\laragon\\bin\\apache\\httpd-2.4.62-240904-win64-VS17\\bin\\httpd -d C:/Users/nb378366/Documents/laragon/bin/apache/httpd-2.4.62-240904-win64-VS17'
+[Wed Nov 05 15:45:10.701752 2025] [mpm_winnt:notice] [pid 18064:tid 532] AH00418: Parent: Created child process 16772
+[Wed Nov 05 15:45:11.273151 2025] [mpm_winnt:notice] [pid 16772:tid 508] AH00354: Child: Starting 64 worker threads.
